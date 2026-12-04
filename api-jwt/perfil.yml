@@ -1,0 +1,21 @@
+info:
+  name: perfil
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://127.0.0.1:5000/area-restrita
+  body:
+    type: json
+    data: ""
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc5NjQwNDEwNywianRpIjoiMmYwZTcwYjEtMWYxYi00NDNmLWE3N2QtZGM5ZTRmZjJmMTEwIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImNhcm9saW5hIiwibmJmIjoxNzk2NDA0MTA3LCJjc3JmIjoiNDNlNzAxYzItMTU1Yy00YjQ1LTk3NjQtZTM3NTllYjcyNDIzIiwiZXhwIjoxNzk2NDA1OTA3fQ.65usP-iwB5LDbJI6zZ6F4jVgaI6Q9tU-XAx1OXZ2Ins
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
